@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início</title>
+    <link rel="stylesheet" href="css/inicio.css">
+</head>
+<body>
+
+<header class="topo">
+    <div class="topo-conteudo">
+        <a href="produtos.html" class="logo">Sistema de <span>Produtos</span></a>
+
+        <nav class="topo-links">
+            <a href="produtoestatico.php">Catálogo</a>
+            <a href="login.php" class="btn">Entrar</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h1>Gerencie seus <span>produtos</span> e usuários</h1>
+        <p>Escolha abaixo o que deseja acessar.</p>
+
+        <div class="hero-botoes">
+            <a href="login.php" class="btn btn-grande">Entrar no sistema</a>
+            <a href="produtoestatico.php" class="btn btn-grande btn-contorno">Ver catálogo</a>
+        </div>
+    </section>
+
+    <section class="cards">
+
+        <a href="principal.php" class="card">
+            <span class="icone">🏠</span>
+            <h2>Página principal</h2>
+            <p>Painel de boas-vindas do sistema.</p>
+            <em class="selo">Requer login</em>
+        </a>
+
+        <a href="produtos.php" class="card">
+            <span class="icone">📦</span>
+            <h2>Produtos cadastrados</h2>
+            <p>Veja todos os produtos e abra os detalhes.</p>
+            <em class="selo">Requer login</em>
+        </a>
+
+        <a href="index.php" class="card">
+            <span class="icone">➕</span>
+            <h2>Inserir produto</h2>
+            <p>Cadastre um produto com várias imagens.</p>
+        </a>
+
+        <a href="produtoestatico.php" class="card">
+            <span class="icone">🛍️</span>
+            <h2>Catálogo público</h2>
+            <p>Vitrine com nome, descrição e preço.</p>
+        </a>
+
+        <a href="usuarios.php" class="card">
+            <span class="icone">👥</span>
+            <h2>Listar usuários</h2>
+            <p>Edite ou exclua usuários cadastrados.</p>
+            <em class="selo">Requer login</em>
+        </a>
+
+        <a href="usuarios.php?acao=inserir" class="card">
+            <span class="icone">🙋</span>
+            <h2>Inserir usuário</h2>
+            <p>Crie um novo acesso ao sistema.</p>
+            <em class="selo">Requer login</em>
+        </a>
+
+    </section>
+
+</main>
+
+<footer class="rodape">
+    <p>© Sistema de Produtos</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --laranja: #ff6b35;
+    --laranja-escuro: #e85d2a;
+    --laranja-claro: #fff1eb;
+    --creme: #fffaf7;
+    --branco: #ffffff;
+    --texto: #27272a;
+    --cinza: #71717a;
+    --borda: #f0e2dc;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: var(--texto);
+    background:
+        radial-gradient(circle at top left, #ffe3d5 0, transparent 30%),
+        radial-gradient(circle at bottom right, #ffeadf 0, transparent 30%),
+        var(--creme);
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ===== TOPO ===== */
+.topo {
+    background: var(--branco);
+    border-bottom: 1px solid var(--borda);
+    box-shadow: 0 4px 18px rgba(83, 39, 21, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.topo-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.logo { font-size: 1.3rem; font-weight: 800; }
+.logo span { color: var(--laranja); }
+
+.topo-links { display: flex; align-items: center; gap: 18px; }
+.topo-links > a:not(.btn) { font-weight: 600; color: var(--cinza); transition: .2s; }
+.topo-links > a:not(.btn):hover { color: var(--laranja-escuro); }
+.saudacao { font-size: .9rem; color: var(--cinza); }
+
+/* ===== BOTÕES ===== */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid var(--laranja);
+    border-radius: 10px;
+    background: var(--laranja);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .25s ease;
+}
+.btn:hover {
+    background: var(--laranja-escuro);
+    border-color: var(--laranja-escuro);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(232, 93, 42, .25);
+}
+.btn-contorno { background: transparent; color: var(--laranja-escuro); }
+.btn-contorno:hover { color: #fff; }
+.btn-grande { padding: 14px 28px; font-size: 1rem; }
+
+/* ===== HERO ===== */
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero { text-align: center; padding: 70px 0 45px; }
+
+.hero h1 { font-size: 2.8rem; font-weight: 800; line-height: 1.15; }
+.hero h1 span { color: var(--laranja); }
+
+.hero p {
+    margin: 18px auto 0;
+    max-width: 520px;
+    font-size: 1.1rem;
+    color: var(--cinza);
+}
+
+.hero-botoes {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* ===== CARDS ===== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    padding-bottom: 70px;
+}
+
+.card {
+    position: relative;
+    padding: 28px;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(83, 39, 21, .06);
+    transition: .3s ease;
+}
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--laranja);
+    box-shadow: 0 15px 30px rgba(83, 39, 21, .13);
+}
+
+.icone {
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    background: var(--laranja-claro);
+    font-size: 1.6rem;
+}
+
+.card h2 { font-size: 1.15rem; margin-bottom: 6px; }
+.card:hover h2 { color: var(--laranja-escuro); }
+.card p { font-size: .93rem; color: var(--cinza); }
+
+.selo {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    padding: 3px 10px;
+    border-radius: 20px;
+    background: var(--laranja-claro);
+    color: var(--laranja-escuro);
+    font-size: .72rem;
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+    padding: 22px;
+    text-align: center;
+    font-size: .88rem;
+    color: var(--cinza);
+    border-top: 1px solid var(--borda);
+    background: var(--branco);
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 900px) {
+    .cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .hero { padding: 45px 0 30px; }
+    .hero h1 { font-size: 2rem; }
+    .cards { grid-template-columns: 1fr; }
+    .saudacao { display: none; }
+}
